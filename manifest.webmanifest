@@ -1,0 +1,33 @@
+{
+  "name": "guita",
+  "short_name": "guita",
+  "lang": "es-AR",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0F0F10",
+  "theme_color": "#0F0F10",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/icono.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/app/id6847128536",
+      "id": "id6847128536"
+    },
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=ar.guita.app",
+      "id": "ar.guita.app"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# guita
+
+> App de control de gastos para Argentina, para iPhone y Android. Anota tus gastos, suma tus cuotas y te dice cuánto podés gastar por día para llegar a fin de mes.
+
+- Anotar: con una foto del ticket, a mano, contándolo («café 4200») o con Siri y Atajos. Los pagos de Mercado Pago pueden entrar solos.
+- Cuotas: cuánto pagás este mes y en los que vienen.
+- Análisis del mes por categoría, en pesos o en dólares. Metas de ahorro y topes.
+- Privacidad: los gastos quedan en el teléfono; la copia en la nube es opcional. Sin publicidad. guita solo lee: no puede pagar ni transferir.
+- Precio: gratis. guita Pro: US$ 29,99 por año o US$ 3,99 por mes, con 14 días de prueba, cobrado por la App Store o Google Play.
+
+## Enlaces
+
+- [Inicio](https://getguita.app/)
+- [Ayuda, privacidad y términos](https://getguita.app/ayuda/)
+- [App Store](https://apps.apple.com/app/id6847128536)
+- [Google Play](https://play.google.com/store/apps/details?id=ar.guita.app)
+- Contacto: hola@getguita.app
