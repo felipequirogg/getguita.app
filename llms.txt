@@ -5,7 +5,8 @@
 - Anotar: con una foto del ticket, a mano, contándolo («café 4200») o con Siri y Atajos. Los pagos de Mercado Pago pueden entrar solos.
 - Cuotas: cuánto pagás este mes y en los que vienen.
 - Análisis del mes por categoría, en pesos o en dólares. Metas de ahorro y topes.
-- Privacidad: los gastos quedan en el teléfono; la copia en la nube es opcional. Sin publicidad. guita solo lee: no puede pagar ni transferir.
+- Cuenta: con Apple, Google o tu correo, sin contraseña. Guarda los gastos y los recupera en otro teléfono.
+- Privacidad: sin publicidad, y tus datos no se venden. guita solo lee: no puede pagar ni transferir.
 - Precio: gratis. guita Pro: US$ 29,99 por año o US$ 3,99 por mes, con 14 días de prueba, cobrado por la App Store o Google Play.
 
 ## Enlaces
