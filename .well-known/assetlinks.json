@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ar.guita.app",
+      "sha256_cert_fingerprints": [
+        "84:23:06:8C:C6:FA:35:47:A0:EA:8E:E8:65:39:99:5E:1E:73:A5:9A:D0:C0:0D:86:14:94:54:4C:AA:25:9F:74",
+        "71:E6:09:12:6D:6F:C0:1B:ED:22:DA:24:D1:65:A2:C6:C6:E5:82:EB:6C:35:49:FD:E6:72:9F:3C:44:54:27:95"
+      ]
+    }
+  }
+]
